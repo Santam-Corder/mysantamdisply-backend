@@ -1,0 +1,193 @@
+{
+  "teamMembers": [
+    {
+      "id": 11,
+      "name": "Kartik Shankar Narayan",
+      "position": "Chief Sales Officer",
+      "department": "Sales",
+      "avatar": "https://ui-avatars.com/api/?name=Kartik+Shankar+Narayan&background=f39c12&color=fff&bold=true&size=128"
+    },
+    {
+      "id": 1,
+      "name": "Amine Boukhris",
+      "position": "Business Development Manager",
+      "department": "Sales",
+      "avatar": "https://ui-avatars.com/api/?name=Amine+Boukhris&background=f39c12&color=fff"
+    },
+    {
+      "id": 2,
+      "name": "Sama Lavala",
+      "position": "Business Development Executive",
+      "department": "Sales",
+      "avatar": "https://ui-avatars.com/api/?name=Sama+Lavala&background=f39c12&color=fff"
+    },
+    {
+      "id": 9,
+      "name": "Bensin Oommen",
+      "position": "Sales Asst. Manager",
+      "department": "Sales",
+      "avatar": "https://ui-avatars.com/api/?name=Bensin+Oommen&background=f39c12&color=fff"
+    },
+    {
+      "id": 10,
+      "name": "Sales",
+      "position": "Sales Department",
+      "department": "Sales",
+      "avatar": "https://ui-avatars.com/api/?name=Sales+Team&background=f39c12&color=fff"
+    },
+    {
+      "id": 3,
+      "name": "Vimal Raj",
+      "position": "Commercial Manager",
+      "department": "Commercial",
+      "avatar": "https://ui-avatars.com/api/?name=Vimal+Raj&background=e74c3c&color=fff"
+    },
+    {
+      "id": 6,
+      "name": "Assel Bader",
+      "position": "Commercial Asst. Manager",
+      "department": "Commercial",
+      "avatar": "https://ui-avatars.com/api/?name=Assel+Bader&background=e74c3c&color=fff"
+    },
+    {
+      "id": 7,
+      "name": "New Member",
+      "position": "Commercial",
+      "department": "Commercial",
+      "avatar": "https://ui-avatars.com/api/?name=New+Member&background=e74c3c&color=fff"
+    },
+    {
+      "id": 4,
+      "name": "Santam Sharma",
+      "position": "BID and Technical Administrator",
+      "department": "Technical",
+      "avatar": "https://ui-avatars.com/api/?name=Santam+Sharma&background=3498db&color=fff"
+    },
+    {
+      "id": 5,
+      "name": "Astrid Dalgado",
+      "position": "BID Manager",
+      "department": "Technical",
+      "avatar": "https://ui-avatars.com/api/?name=Astrid+Dalgado&background=3498db&color=fff"
+    },
+    {
+      "id": 8,
+      "name": "Rafia Rahat",
+      "position": "Bid Administrator",
+      "department": "Technical",
+      "avatar": "https://ui-avatars.com/api/?name=Rafia+Rahat&background=3498db&color=fff"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "DAEP Security",
+      "status": "active",
+      "deadline": "2026-01-06",
+      "deadlineTime": "16:00",
+      "lead": "Amine Boukhris",
+      "leadId": 1,
+      "progress": 70,
+      "team": [4]
+    },
+    {
+      "id": 2,
+      "title": "Dubai Future Foundation",
+      "status": "active",
+      "deadline": "2026-01-09",
+      "deadlineTime": "12:00",
+      "lead": "Bensin Oommen",
+      "leadId": 9,
+      "progress": 50,
+      "team": []
+    },
+    {
+      "id": 3,
+      "title": "Millennium Hotels IFM",
+      "status": "completed",
+      "deadline": "2025-12-03",
+      "deadlineTime": "15:00",
+      "lead": "Amine Boukhris",
+      "leadId": 1,
+      "progress": 100,
+      "team": [4, 9]
+    },
+    {
+      "id": 4,
+      "title": "AWR Zone 1 IFM",
+      "status": "completed",
+      "deadline": "2025-12-25",
+      "deadlineTime": "18:00",
+      "lead": "Santam Sharma",
+      "leadId": 4,
+      "progress": 100,
+      "team": [3, 4, 5, 8]
+    },
+    {
+      "id": 5,
+      "title": "Burj Khalifa",
+      "status": "completed",
+      "deadline": "2025-10-07",
+      "deadlineTime": "23:59",
+      "lead": "Sama Lavala",
+      "leadId": 2,
+      "progress": 100,
+      "team": [5, 4, 8]
+    },
+    {
+      "id": 6,
+      "title": "ARADA",
+      "status": "completed",
+      "deadline": "2025-12-10",
+      "deadlineTime": "18:00",
+      "lead": "Bensin Oommen",
+      "leadId": 9,
+      "progress": 100,
+      "team": [4, 9, 3]
+    },
+    {
+      "id": 7,
+      "title": "Core Prime",
+      "status": "declined",
+      "deadline": "2025-12-10",
+      "deadlineTime": "23:30",
+      "lead": "Vimal Raj",
+      "leadId": 3,
+      "progress": 30,
+      "team": [4, 6]
+    },
+    {
+      "id": 8,
+      "title": "ADEO",
+      "status": "completed",
+      "deadline": "2025-12-19",
+      "deadlineTime": "14:00",
+      "lead": "Astrid Dalgado",
+      "leadId": 5,
+      "progress": 100,
+      "team": [4, 5, 7, 9]
+    },
+    {
+      "id": 9,
+      "title": "Rufescent Hotels",
+      "status": "completed",
+      "deadline": "2025-10-07",
+      "deadlineTime": "23:59",
+      "lead": "Amine Boukhris",
+      "leadId": 1,
+      "progress": 100,
+      "team": [4]
+    },
+    {
+      "id": 10,
+      "title": "New Project Example",
+      "status": "active",
+      "deadline": "2026-02-01",
+      "deadlineTime": "23:59",
+      "lead": "Santam Sharma",
+      "leadId": 4,
+      "progress": 30,
+      "team": [4, 5, 8]
+    }
+  ]
+}

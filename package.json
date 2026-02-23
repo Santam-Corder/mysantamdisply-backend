@@ -1,0 +1,14 @@
+{
+  "name": "tv-display-dashboard",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Backend + frontend for TV display dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1"
+  }
+}
